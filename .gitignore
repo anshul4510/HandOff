@@ -1,0 +1,142 @@
+# ==========================================
+# Git Ignore for Handoff Project
+# ==========================================
+
+# ------------------------------------------
+# Environment Variables & Private Secrets
+# ------------------------------------------
+.env
+.env.*
+*.env
+!*.env.example
+kaggle.json
+*.pem
+*.key
+*.cert
+*.crt
+
+# ------------------------------------------
+# Python & Virtual Environments
+# ------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# ------------------------------------------
+# Testing & Benchmark Artifacts
+# ------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+results_*.csv
+results/
+*.csv_history.csv
+.locust/
+
+# ------------------------------------------
+# Large Datasets & ML Data (>10MB / Heavy)
+# ------------------------------------------
+ml/data/
+ml/data/processed/
+ml/data/raw/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Ignore generated large CSVs (keep configs/docs safe)
+data/
+*.csv
+
+# ------------------------------------------
+# ML Model Checkpoints & Serialized Weights
+# ------------------------------------------
+ml/models/*.joblib
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.model
+
+# ------------------------------------------
+# Vector Database & Embeddings Storage
+# ------------------------------------------
+qdrant_storage/
+qdrant_data/
+vector_db/
+vector_store/
+embeddings/
+
+# ------------------------------------------
+# Databases & Local Storage
+# ------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+backend/app/*.db
+backend/*.db
+
+# ------------------------------------------
+# Node.js / Next.js Frontend
+# ------------------------------------------
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+frontend/out/
+frontend/build/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# ------------------------------------------
+# Logs & Process PID / Cache Files
+# ------------------------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+celerybeat-schedule
+celerybeat-schedule.*
+celery.pid
+
+# ------------------------------------------
+# OS & Editor Metadata
+# ------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
