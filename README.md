@@ -572,7 +572,59 @@ All predictive models were evaluated using a strict **Chronological Hold-Out Tes
 
 ---
 
-## 10. Dependencies
+## 10. Resume Points & ATS Optimization
+
+Use these pre-formatted, metrics-backed bullet points tailored for high ATS (Applicant Tracking System) parsing scores across Software Engineering, Backend, Full-Stack, and Machine Learning roles.
+
+### Option 1: Full-Stack / Software Engineering Focus
+```text
+Handoff — Process Intelligence & SLA Risk Forecasting Platform
+Next.js 16, TypeScript, FastAPI, PostgreSQL, Redis, Celery, WebSockets, Docker, Pytest
+
+• Architected an end-to-end workflow risk platform ingesting 107,120+ historical Jira issues and reconstructing 199,998 event logs into an event-sourced audit timeline.
+• Built high-performance asynchronous REST and WebSocket microservices using FastAPI and Next.js, serving live ML risk evaluations with <6ms auth middleware latency.
+• Engineered a two-tier caching and distributed background processing layer using Redis and Celery, reducing heavy inference latency on repeated reads.
+• Implemented stateless JWT authentication with Role-Based Access Control (RBAC) across 3 privilege tiers (Member, Manager, Admin) and protected endpoints with token-bucket rate limiting.
+• Established a rigorous automated testing framework (Pytest, HTTPX, Locust) with in-memory SQLite isolation, achieving 100% pass rate across ML and API suites.
+```
+
+### Option 2: Machine Learning & MLOps Focus
+```text
+Handoff — ML-Driven Workflow Risk & Predictive Intelligence Engine
+Python, XGBoost, TreeSHAP, Sentence-Transformers, Pandas, NumPy, Scikit-learn, PostgreSQL
+
+• Designed an offline ML pipeline predicting ticket SLA-breach probability (0.6861 ROC-AUC, 93.8% Recall) and remaining resolution time (36.17 MAE) on heavily skewed time-to-resolve distributions.
+• Developed a point-in-time snapshot generator enforcing zero temporal leakage across chronological train/val/test splits, validated via automated regression tests.
+• Integrated TreeSHAP local interpretability layer to deconstruct model predictions into actionable root-cause factor attributions on the live frontend.
+• Built a semantic search engine using pretrained Sentence-Transformers (all-MiniLM-L6-v2) to map ticket descriptions into dense vector embeddings for cosine similarity retrieval.
+• Handled severe class imbalance via cost-sensitive learning (scale_pos_weight = 7.32), successfully capturing >93% of at-risk tickets before SLA threshold breaches.
+```
+
+### Option 3: Backend & Distributed Systems Focus
+```text
+Handoff — Distributed Workflow Intelligence & Real-Time Analytics Backend
+FastAPI, Python 3.12, PostgreSQL, Redis, Celery, SQLAlchemy, Alembic, OAuth2/JWT
+
+• Developed a scalable backend system processing 200k+ workflow events with normalized PostgreSQL schema, UUID primary keys, and indexed JSONB fields for flexible ML payloads.
+• Created real-time push notification architecture using ASGI WebSockets and in-memory connection pooling, streaming risk reassessments to active clients without polling.
+• Optimized complex workflow bottleneck aggregations across ticket transitions using Redis TTL caching and Alembic database version control.
+• Conducted empirical load testing using Locust, benchmarking authentication middleware throughput, rate limiter resilience, and CPU-intensive bcrypt hashing algorithms.
+```
+
+### ATS Keywords & Core Competencies Matrix
+| Category | ATS Keywords & Technical Proficiencies |
+| :--- | :--- |
+| **Languages** | Python 3.12, TypeScript, JavaScript (ES6+), SQL, HTML5/CSS3 |
+| **Backend & Web** | FastAPI, Uvicorn, ASGI, RESTful APIs, WebSockets, Pydantic, OAuth2, JWT, RBAC, Middleware |
+| **Frontend** | Next.js 16 (App Router), React 19, Tailwind CSS, Recharts, Responsive UI, Lucide Icons |
+| **Databases & Cache** | PostgreSQL 16, SQLAlchemy 2.0 ORM, Alembic Migrations, Redis 7.0 (In-Memory Caching, Token Bucket) |
+| **Asynchronous & Queues**| Celery, Event-Driven Architecture, Task Queues, Message Brokers, Background Workers |
+| **Machine Learning / AI**| XGBoost, Gradient Boosting, TreeSHAP, Sentence-Transformers, Scikit-Learn, Pandas, NumPy, Vector Search, Cosine Similarity, Feature Engineering, Temporal Leakage Prevention |
+| **Testing & Tooling** | Pytest, Test-Driven Development (TDD), Fixtures, Mocking, HTTPX, Locust (Load Testing), Git, GitHub |
+
+---
+
+## 11. Dependencies
 
 ### Core Backend & Web Framework
 - **FastAPI** (`0.115.x`): High-performance ASGI REST and WebSocket API.
@@ -613,7 +665,7 @@ All predictive models were evaluated using a strict **Chronological Hold-Out Tes
 
 ---
 
-## 11. Contributing Guidelines
+## 12. Contributing Guidelines
 
 We welcome contributions from the open-source community. To ensure smooth collaboration:
 
@@ -627,6 +679,7 @@ We welcome contributions from the open-source community. To ensure smooth collab
 
 ---
 
-## 12. License
+## 13. License
 
 This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for complete details.
+
